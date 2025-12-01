@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtualenvs
+venv/
+.env/
+.env*/ 
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
